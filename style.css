@@ -1,0 +1,18 @@
+body {
+ background-image: url(https://img.freepik.com/premium-vector/light-abstract-background-green-color_554888-1981.jpg?w=2000);
+  background-position:center;
+  background-size:cover;
+}
+
+.card {
+  border: none;
+}
+
+.btn-primary {
+  background-color:blue;
+  border-color: blue;
+}
+
+.btn-primary:hover {
+  background-color:blue;
+}
